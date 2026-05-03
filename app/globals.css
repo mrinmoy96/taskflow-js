@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:       #07080d;
+  --bg-2:     #0d0e16;
+  --bg-3:     #13141f;
+  --card:     #181925;
+  --border:   #252636;
+  --border-2: #2e2f45;
+  --text:     #edeef8;
+  --text-2:   #9899b8;
+  --text-3:   #55566e;
+  --indigo:   #6366f1;
+  --indigo-l: #818cf8;
+  --indigo-glow: rgba(99,102,241,0.18);
+  --emerald:  #10b981;
+  --amber:    #f59e0b;
+  --rose:     #f43f5e;
+  --orange:   #f97316;
+  --sky:      #38bdf8;
+}
+
+*  { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 4px; }
+
+@keyframes fadeUp   { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn   { from { opacity:0; } to { opacity:1; } }
+@keyframes spin     { to { transform: rotate(360deg); } }
+@keyframes shimmer  { 0%,100%{ opacity:.4; } 50%{ opacity:1; } }
+@keyframes scaleIn  { from { opacity:0; transform:scale(.97); } to { opacity:1; transform:scale(1); } }
+
+.fade-up  { animation: fadeUp  .35s cubic-bezier(.22,.68,0,1.2) both; }
+.fade-in  { animation: fadeIn  .25s ease both; }
+.scale-in { animation: scaleIn .25s cubic-bezier(.22,.68,0,1.2) both; }
+.spinner  { animation: spin .7s linear infinite; }
+.shimmer  { animation: shimmer 1.4s ease infinite; }
